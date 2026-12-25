@@ -1,7 +1,7 @@
 <div align="center">
 
 # Тестер видеопамяти RX и RTX (OpenCL)
-### AMD Radeon & NVIDIA GPU VRAM Memory Tester (OpenCL)
+### RX & RTX GPU VRAM Memory Tester (OpenCL)
 
 ![Platform](https://shields.io)
 ![Python](https://shields.io)
